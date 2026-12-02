@@ -1,0 +1,25 @@
+# Annuaire Experts
+
+## Description
+Application Android native permettant de trouver
+des professionnels spécialisés dans les urgences domestiques.
+
+## Technologies
+- Java
+- Android Studio
+- XML
+
+## Fonctionnalités
+- Affichage des experts.
+- Filtrage selon la disponibilité.
+- Consultation des profils.
+- Appel téléphonique.
+- Localisation GPS.
+- Demande de devis.
+
+## Membres du groupe
+- Raghed Chamekh A01
+- Mariem ladjimi A01
+
+## Année universitaire
+2026-2027
