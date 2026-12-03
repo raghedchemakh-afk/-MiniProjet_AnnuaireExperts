@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- 1: إنشاء واجهة قابلة للتمرير -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FA">
+
+    <!-- 2: إنشاء الحاوية الرئيسية -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- 3: عرض عنوان صفحة التفاصيل -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fiche d'intervention"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#172B4D"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- 4: عرض صورة الخبير -->
+        <ImageView
+            android:id="@+id/imgDetailIcone"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_gravity="center"
+            android:contentDescription="Icône de spécialité"
+            android:scaleType="fitCenter"/>
+
+        <!-- 5: عرض اسم الخبير -->
+        <TextView
+            android:id="@+id/txtDetailNom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:textColor="#172B4D"
+            android:layout_marginTop="12dp"/>
+
+        <!-- 6: عرض تخصص الخبير -->
+        <TextView
+            android:id="@+id/txtDetailSpecialite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textSize="17sp"
+            android:textColor="#64748B"/>
+
+        <!-- 7: عرض ترتيب الخبير في القائمة -->
+        <TextView
+            android:id="@+id/txtDetailPosition"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#2563EB"
+            android:layout_margin="16dp"/>
+
+        <!-- 8: عرض التعريفة بالساعة -->
+        <TextView
+            android:id="@+id/txtDetailTarif"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:padding="12dp"/>
+
+        <!-- 9: عرض رقم الهاتف -->
+        <TextView
+            android:id="@+id/txtDetailTelephone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:padding="8dp"/>
+
+        <!-- 10: عرض البريد الإلكتروني -->
+        <TextView
+            android:id="@+id/txtDetailEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:padding="8dp"/>
+
+        <!-- 11: عرض حالة توفر الخبير -->
+        <TextView
+            android:id="@+id/txtDetailDisponibilite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:padding="8dp"/>
+
+        <!-- 12: عرض إحداثيات الموقع الجغرافي -->
+        <TextView
+            android:id="@+id/txtDetailGPS"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:padding="8dp"/>
+
+        <!-- 13: إنشاء زر الاتصال -->
+        <Button
+            android:id="@+id/btnAppeler"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Appeler"
+            android:layout_marginTop="16dp"/>
+
+        <!-- 14: إنشاء زر تحديد الموقع -->
+        <Button
+            android:id="@+id/btnLocaliser"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Localiser"
+            android:layout_marginTop="8dp"/>
+
+        <!-- 15: إنشاء زر طلب عرض السعر -->
+        <Button
+            android:id="@+id/btnDevis"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Demander un devis"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+</ScrollView>
